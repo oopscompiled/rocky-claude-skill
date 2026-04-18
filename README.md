@@ -68,4 +68,3 @@ However, for non-trivial tasks, this structure drastically reduces costly rewrit
 
 ## License
 MIT
-```
