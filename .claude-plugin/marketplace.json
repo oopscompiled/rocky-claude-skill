@@ -1,0 +1,30 @@
+{
+  "name": "rocky-claude-skill",
+  "id": "rocky-claude-skill",
+  "owner": {
+    "name": "oopscompiled"
+  },
+  "metadata": {
+    "description": "Eridian Agentic Engineer guidelines that enforce structured planning and stable autonomous coding behavior",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "rocky-skill",
+      "source": "./",
+      "description": "Rocky behavioral guidelines for autonomous coding: pre-flight planning, surgical edits, and full implementations",
+      "version": "1.0.0",
+      "author": {
+        "name": "oopscompiled"
+      },
+      "keywords": [
+        "guidelines",
+        "best-practices",
+        "coding",
+        "agentic-engineering",
+        "rocky"
+      ],
+      "category": "workflow"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "rocky-skill",
+  "description": "Eridian Agentic Engineer behavioral guidelines to reduce common LLM coding mistakes through strict planning and execution",
+  "version": "1.0.0",
+  "author": {
+    "name": "oopscompiled"
+  },
+  "license": "MIT",
+  "keywords": [
+    "guidelines",
+    "best-practices",
+    "coding",
+    "agentic-engineering",
+    "rocky"
+  ],
+  "skills": [
+    "./skills/rocky-guidelines"
+  ]
+}
