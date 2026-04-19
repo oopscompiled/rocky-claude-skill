@@ -9,7 +9,6 @@ But this isn't just a fun roleplay. This skill is engineered for the modern era 
 ## Install
 
 ### Option A: Claude Code Plugin (recommended)
-From within Claude Code, first add the marketplace (replace `<your-username>` with your actual GitHub username if publishing):
 ```bash
 /plugin marketplace add oopscompiled/rocky-claude-skill
 ```
